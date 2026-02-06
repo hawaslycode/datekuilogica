@@ -5,7 +5,7 @@ public class Main {
 
         do {
             System.out.println("\n###############################");
-            System.out.println("#      LOGICA DATEKUI         #");
+            System.out.println("#          DATEKUI            #");
             System.out.println("###############################");
             System.out.println("1. Entrar como Profesor");
             System.out.println("2. Entrar como Estudiante");

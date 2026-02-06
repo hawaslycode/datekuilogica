@@ -1,5 +1,4 @@
 import java.util.Scanner;
-
 public class DatosGlobales {
     public static Scanner sc = new Scanner(System.in);
 
@@ -45,14 +44,14 @@ public class DatosGlobales {
 
     public static void inicializarDatos() {
         // Cursos Iniciales
-        crearCursoFicticio("Java Basico", "Fundamentos", 0, 30, "CUR01", "2026-02-01", "2026-03-01");
-        crearCursoFicticio("Logica", "Algoritmos", 10000, 20, "CUR02", "2026-02-05", "2026-03-05");
-        crearCursoFicticio("IntelliJ", "Herramientas", 50000, 15, "CUR03", "2026-02-10", "2026-02-20");
+        crearCursoFicticio("SQL Server Management", "Bases de datos para integrar a proyectos escalados ", 20000, 3, "CUR01", "2025-11-19", "2026-02-06");
+        crearCursoFicticio("Java 1", "Uso de variables y fundamentos de java", 10000, 2, "CUR02", "2025-11-19", "2026-02-06");
+        crearCursoFicticio("HTML Y CSS", "Desarrollo web para principiantes", 50000, 2, "CUR03", "2025-11-19", "2026-02-06");
 
         // Materias Iniciales
-        crearMateriaFicticia("Matematicas", "Calculo I", 0, 40, "MAT01", "2026-02-01", "2026-06-01");
-        crearMateriaFicticia("Programacion", "Estructuras", 0, 25, "MAT02", "2026-02-01", "2026-06-01");
-        crearMateriaFicticia("Bases de Datos", "SQL", 0, 30, "MAT03", "2026-02-01", "2026-06-01");
+        crearMateriaFicticia("Introduccion", "Fundamentos HTML, CSS, TAILWIND y uso de GIT", 40, "MAT01", "2025-11-19", "2026-02-06");
+        crearMateriaFicticia("Logica", "Algoritmos y uso de Java", 25, "MAT02", "2025-11-19", "2026-02-06");
+        crearMateriaFicticia("Bases de Datos", "Herramientas para desarrollar y crear bases de datos", 30, "MAT03", "2025-11-19", "2026-02-06");
     }
 
     private static void crearCursoFicticio(String n, String d, double p, int c, String cod, String fi, String ff) {
@@ -63,11 +62,10 @@ public class DatosGlobales {
         cantidadCursos++;
     }
 
-    private static void crearMateriaFicticia(String n, String d, double p, int c, String cod, String fi, String ff) {
+    private static void crearMateriaFicticia(String n, String d, int c, String cod, String fi, String ff) {
         materiaNombres[cantidadMaterias] = n; materiaDesc[cantidadMaterias] = d;
-        materiaPrecios[cantidadMaterias] = p; materiaCupos[cantidadMaterias] = c;
-        materiaCodigos[cantidadMaterias] = cod; materiaFechaInicio[cantidadMaterias] = fi;
-        materiaFechaFin[cantidadMaterias] = ff;
+        materiaCupos[cantidadMaterias] = c; materiaCodigos[cantidadMaterias] = cod;
+        materiaFechaInicio[cantidadMaterias] = fi; materiaFechaFin[cantidadMaterias] = ff;
         cantidadMaterias++;
     }
 }
